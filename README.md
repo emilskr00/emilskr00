@@ -1,16 +1,18 @@
-## Hi there 👋
+# Emil Kristiansen
 
-<!--
-**emilskr00/emilskr00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. student in Human-Computer Interaction at the University of Siegen, originally from Norway. My background is in psychology and computer science, and I am interested in how people perceive and interact with technology, and in building interfaces and robots that work well for them.
 
-Here are some ideas to get you started:
+## Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Pepper storyteller:** a social robot that tells fairy tales in German, using speech pauses and gestures, designed for an elderly care-home setting. Built with Choregraphe and Python as part of a robotics seminar.
+- **3D prototyping:** designing with Autodesk Fusion, including AI-assisted design.
+- **Nihongo path:** a study guide for learning Japanese.
+
+## Interests
+
+Human-robot interaction · UI design and web development · cognition and attention · responsible and ethical AI
+
+## Contact
+
+- Portfolio: [emilskr00.github.io](https://emilskr00.github.io)
+- Email: emil.kristiansen@student.uni-siegen.de

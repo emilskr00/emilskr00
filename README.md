@@ -8,6 +8,10 @@ M.Sc. student in Human-Computer Interaction at the University of Siegen, origina
 - **3D prototyping:** designing with Autodesk Fusion, including AI-assisted design.
 - **Nihongo path:** a study guide for learning Japanese.
 
+## Projects
+
+- **[Task Manager CLI](https://github.com/emilskr00/task-manager-cli):** a command-line task manager in Python with priorities, due dates, categories, filters, search and import/export, shown in colour-coded tables.
+
 ## Interests
 
 Human-robot interaction · UI design and web development · cognition and attention · responsible and ethical AI
